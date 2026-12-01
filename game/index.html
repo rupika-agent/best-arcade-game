@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Courier — 星隕信使</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070a1e;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    width: min(100vw, 960px);
+    line-height: 0;
+  }
+  canvas {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #0b1030;
+    cursor: crosshair;
+    border-radius: 4px;
+  }
+  #hint {
+    line-height: 1.4;
+    text-align: center;
+    color: #9fb0d8;
+    font-size: 13px;
+    padding: 8px 0 0 0;
+  }
+  #hint b { color: #f4f7ff; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hint"><b>Starfall Courier</b> — catch star shards, dodge meteors, chase golden comets. &larr; &rarr; or mouse to fly, P pause, R restart, M mute.</div>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
